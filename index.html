@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Аляска — разработчик сайтов и Telegram-ботов</title>
+  <meta name="description" content="Портфолио Аляски. Сайты, Telegram-боты и мини-приложения. Посмотрите интерактивные демо и напишите мне в Telegram.">
+  <meta name="theme-color" content="#060811">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/alaska.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="demos.css">
+  <script src="main.js" defer></script>
+  <script src="demos.js" defer></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="tg" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M21.98 4.65c.29-1.6-.61-2.08-1.74-1.62L2.3 10.02c-1.22.48-1.2 1.16-.22 1.46l4.64 1.45L17.44 6.2c.47-.28.92-.13.56.19l-8.67 7.88-.33 4.8c.49 0 .71-.22.99-.49l2.26-2.2 4.71 3.49c.87.48 1.49.22 1.71-.82z"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></symbol>
+    <symbol id="eye" viewBox="0 0 24 24"><path d="M2 12s3.7-7 10-7 10 7 10 7-3.7 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3.1"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2.5"/><path d="M15.5 5.2A2.2 2.2 0 0 0 13.3 3H6a2.5 2.5 0 0 0-2.5 2.5V14A2.5 2.5 0 0 0 6 16.5"/></symbol>
+    <symbol id="spark" viewBox="0 0 32 32"><path d="M16 0c1.9 12.5 3.5 14.1 16 16-12.5 1.9-14.1 3.5-16 16C14.1 19.5 12.5 17.9 0 16 12.5 14.1 14.1 12.5 16 0Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.8c0-1.6 1.2-2.2 2.6-1.4l12 7.2c1.2.7 1.2 2.1 0 2.8l-12 7.2C7.2 21.4 6 20.8 6 19.2Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="M19 5v14"/><path d="M5 5v14l11-7z" fill="currentColor"/></symbol>
+  </svg>
+  <a class="skip" href="#projects">К проектам</a>
+  <header id="header">
+    <div class="wrap bar">
+      <a class="brand" href="#home" aria-label="Аляска, на главную"><img src="assets/mark.svg" width="44" height="38" alt="">ALASKA</a>
+      <nav id="navigation" aria-label="Разделы сайта">
+        <a href="#home" aria-current="location">Главная</a>
+        <a href="#projects">Проекты</a>
+        <a href="#about">Обо мне</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <div class="controls">
+        <button id="sound" class="sound" type="button" aria-pressed="false" aria-label="Фоновая музыка">
+          <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+          <span id="sound-label">Звук выкл.</span>
+        </button>
+        <button id="menu" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Меню"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-labelledby="headline">
+      <div class="atmosphere" aria-hidden="true"></div>
+      <canvas id="stars" aria-hidden="true"></canvas>
+      <div class="wrap intro">
+        <div class="intro-text">
+          <p class="availability"><i></i>Открыт для проектов</p>
+          <h1 id="headline">Привет, я<br><span class="name">Аляска<svg class="rays" viewBox="0 0 64 66" aria-hidden="true"><path d="M8 28Q10 19 17 4M23 39Q37 24 50 19M30 55Q48 52 59 56"/></svg></span></h1>
+          <p class="lead">Разрабатываю Telegram-ботов,<br>сайты и мини-приложения.</p>
+          <div class="actions">
+            <a class="button primary" href="#projects"><svg class="icon"><use href="#grid"/></svg>Мои проекты</a>
+            <a class="button ghost" href="https://t.me/alaskacom" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#tg"/></svg>Написать мне</a>
+          </div>
+        </div>
+        <div class="stage" id="stage">
+          <div class="aura"></div>
+          <div class="artwork">
+            <svg class="orbit-lines" viewBox="0 0 700 650" aria-hidden="true">
+              <defs>
+                <linearGradient id="orbit-ink" x1="0" y1="0" x2=".96" y2=".13"><stop stop-color="#3668f4" stop-opacity=".85"/><stop offset=".18" stop-color="#5181f9" stop-opacity=".26"/><stop offset=".68" stop-color="#486efe" stop-opacity=".27"/><stop offset="1" stop-color="#849dff" stop-opacity=".67"/></linearGradient>
+                <linearGradient id="orbit-light"><stop stop-color="#5875ff" stop-opacity=".12"/><stop offset=".32" stop-color="#89a2ff" stop-opacity=".81"/><stop offset=".59" stop-color="#6484fc" stop-opacity=".11"/><stop offset="1" stop-color="#6553ff" stop-opacity=".65"/></linearGradient>
+              </defs>
+              <ellipse cx="350" cy="327" rx="353" ry="176" transform="rotate(-26 350 327)" stroke="url(#orbit-ink)"/>
+              <ellipse cx="350" cy="324" rx="311" ry="217" transform="rotate(32 350 324)" stroke="url(#orbit-light)" opacity=".68"/>
+              <ellipse cx="350" cy="325" rx="340" ry="268" transform="rotate(-43 350 325)" stroke="#5d82ff" opacity=".22" stroke-dasharray="3 8"/>
+            </svg>
+            <div class="shines" aria-hidden="true"><svg><use href="#spark"/></svg><svg><use href="#spark"/></svg><svg><use href="#spark"/></svg><svg><use href="#spark"/></svg><svg><use href="#spark"/></svg></div>
+            <div class="float">
+              <img class="mascot" src="assets/alaska.webp" width="1254" height="1254" fetchpriority="high" draggable="false" alt="Маскот Аляски в синем худи за ноутбуком">
+            </div>
+            <div id="fallback" aria-hidden="true">
+              <span class="badge-plane"><svg><use href="#tg"/></svg></span>
+              <span class="badge-code">&lt;/&gt;</span>
+              <span class="badge-cube"><b></b><b></b><b></b><b></b><b></b><b></b></span>
+              <i></i><i></i>
+            </div>
+            <canvas id="models" aria-hidden="true"></canvas>
+          </div>
+          <div class="reflection" aria-hidden="true"></div>
+        </div>
+      </div>
+      <a href="#projects" class="scroll"><span class="mouse"></span>Листай вниз</a>
+    </section>
+    <section id="projects" class="wrap content">
+      <h2>Избранные проекты<svg class="spark"><use href="#spark"/></svg></h2>
+      <div class="projects-list">
+        <button class="project" data-demo="moka" aria-haspopup="dialog">
+          <span class="cover"><img src="assets/moka.webp" alt="Капучино в терракотовой чашке" loading="lazy" width="1024" height="683"><span class="cover-label">Сайт кофейни</span></span>
+          <span class="project-info"><strong>Moka</strong>
+            <span>Выбери напиток, размер и молоко. Собери заказ к удобному времени.</span>
+            <span class="try"><svg class="icon"><use href="#eye"/></svg>Открыть демо</span>
+          </span>
+        </button>
+        <button class="project" data-demo="echo" aria-haspopup="dialog">
+          <span class="cover"><img src="assets/echo.webp" alt="Робот поддержки в наушниках" loading="lazy" width="1024" height="683"><span class="cover-label">Telegram-бот</span></span>
+          <span class="project-info"><strong>Echo Support</strong>
+            <span>Узнай статус заказа в чате или передай вопрос оператору.</span>
+            <span class="try"><svg class="icon"><use href="#eye"/></svg>Открыть демо</span>
+          </span>
+        </button>
+        <button class="project" data-demo="pulse" aria-haspopup="dialog">
+          <span class="cover"><img src="assets/pulse.webp" alt="Музыкальные наушники в фиолетовом свете" loading="lazy" width="1024" height="683"><span class="cover-label">Mini App</span></span>
+          <span class="project-info"><strong>Pulse</strong>
+            <span>Включи трек, полистай плейлист и сохрани любимые композиции.</span>
+            <span class="try"><svg class="icon"><use href="#eye"/></svg>Открыть демо</span>
+          </span>
+        </button>
+      </div>
+    </section>
+    <section id="about" class="wrap content">
+      <div class="about-text">
+        <h2>Обо мне<svg class="spark"><use href="#spark"/></svg></h2>
+        <p>Я Аляска. Помогаю бизнесу принимать заказы, отвечать клиентам и запускать сервисы в Telegram и в браузере.</p>
+        <p>Начинаю с того, что человек хочет сделать на экране. Затем собираю интерфейс, пишу код и проверяю, как всё работает с телефона.</p>
+      </div>
+      <div class="services">
+        <details open><summary>Telegram-боты</summary><p>Настраиваю ответы на частые вопросы, сбор заявок и передачу диалога человеку. Подключаю уведомления для команды.</p></details>
+        <details><summary>Сайты</summary><p>Делаю адаптивные лендинги, портфолио и витрины. Добавляю анимации, формы обратной связи и отправку заявок в Telegram.</p></details>
+        <details><summary>Мини-приложения</summary><p>Собираю сервисы внутри Telegram с каталогом, профилем и историей заказов. Для управления контентом добавляю панель администратора.</p></details>
+      </div>
+    </section>
+    <section id="contact" class="content">
+      <div class="wrap">
+        <p class="availability"><i></i>Открыт для проектов</p>
+        <h2>Обсудим <span>проект?</span></h2>
+        <p>Напиши в Telegram, что хочешь сделать и в какие сроки.</p>
+        <div class="actions">
+          <a class="button primary" href="https://t.me/alaskacom" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#tg"/></svg>@alaskacom</a>
+          <button type="button" class="button ghost" id="copy-name"><svg class="icon"><use href="#copy"/></svg><span>Скопировать ник</span></button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <a class="brand" href="#home"><img src="assets/mark.svg" width="34" height="28" alt="">ALASKA</a>
+    <span>© 2026 Аляска</span>
+    <a href="#home">Наверх</a>
+  </footer>
+  <dialog id="demo" aria-labelledby="demo-title">
+    <div class="demo-frame">
+      <header class="demo-head">
+        <h2 id="demo-title"></h2>
+        <button type="button" id="exit" aria-label="Закрыть демо" autofocus><svg class="icon"><use href="#close"/></svg></button>
+      </header>
+      <div id="demo-body"></div>
+    </div>
+  </dialog>
+  <div id="message" role="status"></div>
+</body>
+</html>

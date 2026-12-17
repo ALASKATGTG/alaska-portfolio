@@ -1,0 +1,132 @@
+html.modal-on{overflow:hidden}
+#demo{padding:0;color:#f6f7ff;background:#101726;width:550px;max-width:calc(100vw - 32px);max-height:calc(100dvh - 40px);margin:auto;border-radius:26px;box-shadow:0 40px 130px #000b;border:1px solid #cce0ff32;overflow:hidden}
+#demo[open]{animation:turn-in .6s var(--ease)}
+#demo.closing{animation:turn-out .22s ease-in both}
+#demo::backdrop{background:#010511b3;backdrop-filter:blur(13px);-webkit-backdrop-filter:blur(13px);animation:veil .4s ease}
+#demo.closing::backdrop{opacity:0;transition:opacity .2s}
+@keyframes veil{from{opacity:0}to{opacity:1}}
+@keyframes turn-in{from{transform:perspective(1200px) translate3d(0,40px,-260px) rotateY(-27deg) rotateX(7deg);opacity:0}to{transform:perspective(1200px)}}
+@keyframes turn-out{to{transform:perspective(1200px) translateZ(-160px) rotateY(12deg) translateY(28px);opacity:0}}
+.demo-frame{display:flex;flex-direction:column;max-height:calc(100dvh - 42px)}
+.demo-head{display:flex;justify-content:space-between;align-items:center;padding:12px 17px 12px 24px;border-bottom:1px solid #aeb8db18;flex:none}
+.demo-head h2{font-size:1.28rem;letter-spacing:-.03em;display:flex;align-items:center;gap:12px}
+.demo-head h2:after{content:"Демо";font-size:.8125rem;font-weight:450;letter-spacing:0;border:1px solid currentColor;border-radius:30px;padding:4px 10px;opacity:.73}
+#exit{justify-content:center;width:40px;height:40px;background:#ffffff0d;border-radius:100%}
+#exit .icon{width:24px;height:24px}
+#exit:hover{background:#91a5f326}
+#demo-body{overflow-y:auto;overscroll-behavior:contain}
+#demo button:active{scale:.96}
+#demo button{transition:background .22s,scale .25s}
+#demo small{font-size:.84rem}
+/* Coffee configurator */
+#demo.moka{width:790px;background:#fff8ee;color:#301b14}
+.moka .demo-head{border-color:#66300519}
+.moka #exit{background:#4220110d}
+.moka #exit:hover{background:#822d1821}
+.coffee{display:grid;grid-template-columns:42% 58%}
+.cafe-visual{display:flex;flex-direction:column;justify-content:space-between;align-items:start;padding:28px 30px;background:linear-gradient(180deg,#27110477,transparent 55%,#14090099),url(assets/moka.webp) 62% center /cover;color:#fff4df}
+.cafe-visual>span{font:italic 700 4.5rem/1 Georgia,serif;letter-spacing:-.09em}
+.cafe-visual>span span{color:#ff873c}
+.cafe-visual p{font-size:1.15rem;font-weight:550}
+.order{padding:28px 32px 21px;min-width:0}
+.order fieldset{margin:0 0 17px;padding:0;border:0;min-width:0}
+.order legend{padding:0 0 7px;font-size:1rem;font-weight:650}
+.coffee-row{display:flex;gap:7px}
+.coffee-row label{flex:1;cursor:pointer;position:relative}
+.coffee-row input{position:absolute;width:1px;height:1px;opacity:0}
+.coffee-row span,.coffee-go,.quantity{display:flex;align-items:center;justify-content:center;min-height:43px;border-radius:13px;border:1px solid #ead8c7;font-weight:520;font-size:.925rem;letter-spacing:-.025em;white-space:nowrap;transition:background .2s}
+.coffee-row label:hover span{background:#ffead6}
+.coffee-row input:checked+span{background:#44251b;color:#fff6e8;border-color:#44251b}
+.coffee-row input:focus-visible+span{outline:2px solid #cd5725;outline-offset:1px}
+.quantity{border-radius:23px}
+.quantity button{width:42px;height:42px;font-size:1.35rem}
+.quantity output{width:24px;text-align:center;font-size:1.15rem}
+.total{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px}
+.total b,.receipt b{font-size:1.65rem;letter-spacing:-.04em}
+.coffee-go{background:#b54215;border:none;color:white;width:100%;font-size:1.0625rem;min-height:51px;border-radius:14px}
+.coffee-go:hover{background:#92320d}
+.order small{display:block;color:#715447;text-align:center;margin-top:12px}
+.receipt{min-height:345px;display:grid;place-items:center;align-content:center;gap:16px;text-align:center;font-size:1.08rem;line-height:1.6;padding-bottom:24px;animation:enter .6s var(--ease)}
+.receipt svg{color:#ac431b}
+.receipt h3{font-size:1.65rem;letter-spacing:-.04em}
+/* Support chat */
+#demo.echo{width:500px;background:#112032}
+.messenger{display:flex;flex-direction:column;max-height:calc(100dvh - 108px);height:555px;min-height:340px}
+.chat-info{display:flex;align-items:center;padding:15px 20px;gap:12px;background:#172b44}
+.chat-info img{border-radius:50%;object-fit:cover}
+.chat-info small{color:#87c8ff;display:block}
+#restart{margin-left:auto;font-size:.9rem;color:#97cfff;padding-block:6px}
+#chat{flex:auto;overflow:auto;overscroll-behavior:contain;background:radial-gradient(ellipse at 30% 45%,#25587f60,transparent 80%),radial-gradient(#748ec821 1px,transparent 1px) 2px 3px/18px 18px,#0b192c;padding:22px 18px 10px}
+#chat p{width:fit-content;max-width:83%;padding:11px 15px;border-radius:18px 18px 18px 4px;background:#243c57;margin-bottom:11px;animation:enter .32s var(--ease);overflow-wrap:anywhere;white-space:pre-wrap;line-height:1.43}
+#chat .me{margin-left:auto;background:#2562ae;border-radius:18px 18px 4px 18px}
+#chat .typing{color:#79bdff;letter-spacing:.2em}
+.quick{display:flex;align-items:center;gap:7px;padding:13px 15px 0;flex-wrap:wrap}
+.quick button{padding:8px 13px;color:#a6d7ff;background:#27426590;border:1px solid #46719c7a;font-size:.9rem;border-radius:30px;font-weight:550}
+.quick button:hover{background:#2f5076}
+#send{margin:14px 15px 0;display:flex;gap:9px}
+#send input{flex:1;width:0;min-height:47px;background:#20354e;color:#fff;border:0;padding:0 17px;border-radius:24px}
+#send input::placeholder{color:#abc0d5}
+#send button{display:grid;place-items:center;background:#2c93eb;border-radius:100%;width:47px;height:47px}
+#send .icon{width:24px;height:24px}
+.note{padding:10px 0 13px;color:#9eb3ce;text-align:center}
+/* Music player */
+#demo.pulse{width:425px;background:linear-gradient(155deg,#29193b,#141022 65%,#110f1c)}
+.music{padding:20px 28px 24px}
+.album{height:clamp(148px,27svh,232px);overflow:hidden;border-radius:17px}
+.album img{width:100%;height:100%;object-fit:cover;filter:hue-rotate(var(--hue));transition:filter .48s}
+.album.playing img{animation:pulse 5s ease-in-out infinite alternate}
+@keyframes pulse{to{transform:scale(1.075)}}
+.track-meta,.transport,.timing,#playlist button{display:flex;align-items:center;justify-content:space-between}
+.track-meta{margin-top:16px}
+.track-meta h3{font-size:1.58rem;line-height:1.25;letter-spacing:-.04em}
+.track-meta span,.timing,#playlist small{color:#bcaccf}
+.track-meta span{font-size:.92rem}
+#like{padding:12px}
+#like .icon{width:25px;height:25px}
+#like[aria-pressed=true] .icon{color:#fb81bb;fill:currentColor}
+#seek{display:block;width:100%;margin:12px 0 3px;height:18px;appearance:none;background:linear-gradient(to right,#c38dff var(--pos),#ffffff22 0) 0 center /100% 4px no-repeat;cursor:pointer}
+#seek::-webkit-slider-thumb{appearance:none;width:14px;height:14px;border-radius:50%;background:#dfbeff}
+#seek::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#dfbeff;border:0}
+.timing{font-size:.825rem;font-variant-numeric:tabular-nums}
+.transport{justify-content:center;gap:22px;margin-top:-3px}
+.transport button{display:grid;place-items:center;width:48px;height:48px;border-radius:50%}
+.transport button:hover,#playlist button:hover{background:#ffffff10}
+.transport .icon{width:24px;height:24px}
+#previous .icon{transform:rotate(180deg)}
+#toggle{width:56px;height:56px;color:#221433;background:#f4ebff}
+#music-alert{font-size:.88rem;color:#ffa5c4}
+#playlist{margin-top:17px}
+#playlist button{width:100%;padding:0 13px;gap:13px;height:46px;border-radius:12px}
+#playlist .bars{transform:scale(.8)}
+#playlist .bars i{background:#b596d2}
+#playlist small{margin-left:auto}
+#playlist [aria-current=true]{background:#c499ff21;color:#e3c2ff}
+.liked{color:#fb81bb}
+@media(max-width:670px){
+  #demo{max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);border-radius:22px}
+  .demo-frame{max-height:calc(100dvh - 26px)}
+  .demo-head{padding:9px 12px 9px 18px}
+  #demo.moka{width:455px}
+  .coffee{display:block}
+  .cafe-visual{height:clamp(98px,17svh,148px);background-position:55% 52%;padding:14px 22px 15px}
+  .cafe-visual>span{font-size:3rem}
+  .cafe-visual p{font-size:.98rem}
+  .order{padding:18px}
+  .order fieldset{margin-bottom:13px}
+  .coffee-row span{min-height:41px;font-size:clamp(.81rem,3.55vw,.925rem);border-radius:11px}
+  .order legend{font-size:.94rem;padding-bottom:5px}
+  .order small,#demo .note{font-size:.76rem}
+  .messenger{max-height:calc(100dvh - 86px)}
+  .chat-info{padding:12px 14px}
+  .quick{gap:6px;padding:12px 12px 0}
+  .quick button{padding:9px 11px;font-size:.845rem}
+  .music{padding:17px 20px 20px}
+  #playlist{margin-top:12px}
+}
+@media(max-width:369px){
+  .quick button{padding:8px 7px;font-size:.8rem}
+  .order{padding:15px 11px}
+  .coffee-row{gap:4px}
+  #restart{font-size:.825rem}
+  .coffee-row span{font-size:.765rem}
+}
